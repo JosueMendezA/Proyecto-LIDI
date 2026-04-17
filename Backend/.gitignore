@@ -1,0 +1,54 @@
+# ---- Entornos y configuración ----
+.env
+*.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.DS_Store
+
+# ---- Carpetas temporales ----
+tmp_sessions/
+app/temp_sessions/
+persistent_data/
+app/persistent_data/
+persistent_data_local/
+app/persistent_data_local/
+persistent_data_dev/
+app/persistent_data_dev/
+
+# ---- Datasets de demo ----
+demo_datasets/*
+!demo_datasets/.gitkeep
+
+# ---- Archivos de logs ----
+*.log
+
+# ---- Archivos de virtualenv ----
+venv/
+.envrc
+.venv/
+
+# ---- Archivos de tests / coverage ----
+.coverage
+htmlcov/
+.pytest_cache/
+.cache/
+
+# ---- Archivos de Jupyter ----
+.ipynb_checkpoints/
+*.ipynb
+
+# ---- Archivos de compilación ----
+build/
+dist/
+*.egg-info/
+
+# ---- Archivos docker ----
+Dockerfile
+../Dockerfile
+app/Dockerfile
+.env
+persistent_data_dev/
